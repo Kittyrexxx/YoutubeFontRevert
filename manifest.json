@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Font Revert",
+  "version": "1.0.0",
+  "description": "Reverts YouTube video titles, fullscreen overlays, Shorts, and channel headers back to YouTube Sans.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Kittyrex"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "yt-sans-revert@kittyrex.is-my.app"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://www.youtube.com/*"],
+      "css": ["styles.css"],
+      "run_at": "document_start"
+    }
+  ]
+}

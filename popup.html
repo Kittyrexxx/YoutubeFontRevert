@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Kittyrex</title>
+  <style>
+    *, *::before, *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      width: 220px;
+      height: 84px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #06060e;
+      font-family: system-ui, -apple-system, sans-serif;
+      overflow: hidden;
+      user-select: none;
+    }
+
+    a {
+      text-decoration: none;
+      display: inline-block;
+      transition: transform 0.15s ease;
+    }
+
+    a:hover {
+      transform: scale(1.04);
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      background: linear-gradient(
+        90deg,
+        #ff3030,
+        #ffae00,
+        #ffff40,
+        #30ff80,
+        #20dfff,
+        #6860ff,
+        #d040ff,
+        #ff3030
+      );
+      background-size: 300% auto;
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+      animation: rgbSlide 7s linear infinite;
+      filter:
+        drop-shadow(0 0 8px rgba(170, 70, 255, 0.65))
+        drop-shadow(0 0 22px rgba(50, 160, 255, 0.3));
+    }
+
+    @keyframes rgbSlide {
+      from { background-position: 0% center; }
+      to { background-position: 300% center; }
+    }
+  </style>
+</head>
+<body>
+  <a href="https://kittyrex.is-my.app/" target="_blank" rel="noopener noreferrer">
+    <h1>Kittyrex</h1>
+  </a>
+</body>
+</html>

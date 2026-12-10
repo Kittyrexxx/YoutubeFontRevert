@@ -1,0 +1,128 @@
+/* =========================================================
+   1. WATCH PAGE MAIN TITLE
+   ========================================================= */
+ytd-watch-metadata #title h1,
+ytd-watch-metadata #title h1 yt-formatted-string,
+ytd-watch-metadata #title h1 .ytAttributedStringHost,
+#above-the-fold #title h1,
+#above-the-fold #title h1 yt-formatted-string,
+#above-the-fold #title h1 .ytAttributedStringHost,
+ytd-watch-flexy #title h1 {
+  font-family: "YouTube Sans", "Roboto", sans-serif !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.01em !important;
+}
+
+/* =========================================================
+   2. FULLSCREEN PLAYER TOP-LEFT TITLE & FULLSCREEN DESCRIPTION TITLE
+   ========================================================= */
+.ytp-fullscreen-metadata,
+.ytp-fullscreen-metadata *,
+yt-player-overlay-video-details-renderer,
+yt-player-overlay-video-details-renderer *,
+.ytPlayerOverlayVideoDetailsRendererHost,
+.ytPlayerOverlayVideoDetailsRendererHost *,
+html:fullscreen .ytp-chrome-top .ytp-title,
+html:fullscreen .ytp-chrome-top .ytp-title-link,
+html:fullscreen .ytp-chrome-top .ytp-title-text,
+html:fullscreen .ytp-chrome-top .ytp-title-text .ytAttributedStringHost,
+.ytp-fullscreen .ytp-chrome-top .ytp-title,
+.ytp-fullscreen .ytp-chrome-top .ytp-title-link,
+.ytp-fullscreen .ytp-chrome-top .ytp-title-text,
+.ytp-fullscreen .ytp-chrome-top .ytp-title-text .ytAttributedStringHost,
+#movie_player.ytp-fullscreen .ytp-title-link,
+#movie_player.ytp-fullscreen .ytp-title-text,
+#movie_player.ytp-fullscreen .ytp-title-text .ytAttributedStringHost,
+.html5-video-player .ytp-chrome-top .ytp-title,
+.html5-video-player .ytp-chrome-top .ytp-title-link,
+.html5-video-player .ytp-chrome-top .ytp-title-text,
+.html5-video-player .ytp-chrome-top .ytp-title-text .ytAttributedStringHost,
+.ytp-chrome-top .ytp-title-link *,
+.ytp-title-channel-name,
+.ytp-ce-video-title,
+.ytp-ce-channel-title,
+.ytp-videowall-still-info-title,
+.ytp-pause-overlay .ytp-related-title,
+
+/* Fullscreen engagement / description panel title */
+html:fullscreen ytd-engagement-panel-section-list-renderer #title .ytAttributedStringHost,
+.ytp-fullscreen ytd-engagement-panel-section-list-renderer #title .ytAttributedStringHost,
+ytd-watch-flexy[fullscreen] ytd-engagement-panel-section-list-renderer #title .ytAttributedStringHost,
+ytd-watch-flexy[fullscreen] ytd-engagement-panel-title-header-renderer #title-text .ytAttributedStringHost {
+  font-family: "YouTube Sans", "Roboto", sans-serif !important;
+  font-weight: 700 !important;
+}
+
+/* =========================================================
+   3. YOUTUBE SHORTS OVERLAY & SHORTS DESCRIPTION PANEL TITLES
+   ========================================================= */
+/* On-player Shorts title */
+ytd-reel-video-renderer h2.title,
+ytd-reel-video-renderer h2.title yt-formatted-string,
+ytd-reel-video-renderer h2.title .ytAttributedStringHost,
+ytd-reel-player-header-renderer h2.title,
+ytd-reel-player-header-renderer h2.title yt-formatted-string,
+ytd-reel-player-header-renderer h2.title .ytAttributedStringHost,
+yt-shorts-video-title-view-model h2,
+yt-shorts-video-title-view-model span,
+yt-shorts-video-title-view-model .ytAttributedStringHost,
+.ytReelMetapanelViewModelHost h2,
+.ytReelMetapanelViewModelHost span[role="text"],
+.ytReelMetapanelViewModelHost .ytAttributedStringHost,
+ytd-reel-shelf-renderer #title,
+
+/* Shorts Description Slide-Out Panel Title */
+ytd-reel-video-renderer ytd-engagement-panel-section-list-renderer #title,
+ytd-reel-video-renderer ytd-engagement-panel-section-list-renderer #title-text,
+ytd-reel-video-renderer ytd-engagement-panel-section-list-renderer .ytAttributedStringHost,
+ytd-reel-video-renderer ytd-video-description-header-renderer #title,
+ytd-reel-video-renderer ytd-video-description-header-renderer yt-formatted-string,
+ytd-reel-video-renderer ytd-video-description-header-renderer .ytAttributedStringHost,
+ytd-engagement-panel-section-list-renderer[target-id="engagement-panel-structured-description"] #title yt-formatted-string,
+ytd-engagement-panel-section-list-renderer[target-id="engagement-panel-structured-description"] #title .ytAttributedStringHost,
+ytd-engagement-panel-section-list-renderer[target-id="engagement-panel-structured-description"] ytd-video-description-header-renderer #title,
+ytd-engagement-panel-section-list-renderer[target-id="engagement-panel-structured-description"] yt-formatted-string.ytd-video-description-header-renderer,
+ytd-engagement-panel-section-list-renderer[target-id="engagement-panel-structured-description"] .ytAttributedStringHost {
+  font-family: "YouTube Sans", "Roboto", sans-serif !important;
+  font-weight: 700 !important;
+}
+
+/* =========================================================
+   4. CHANNEL PAGE HEADER & CHANNEL NAME (Legacy + New ViewModel)
+   ========================================================= */
+yt-page-header-view-model h1,
+yt-page-header-view-model h1 span,
+yt-page-header-view-model h1 .ytAttributedStringHost,
+.yt-page-header-view-model__page-header-title,
+.yt-page-header-view-model__page-header-title span,
+.yt-page-header-view-model__page-header-title .ytAttributedStringHost,
+yt-dynamic-text-view-model h1,
+yt-dynamic-text-view-model h1 span,
+yt-dynamic-text-view-model h1 .ytAttributedStringHost,
+#channel-header #channel-name,
+#channel-header #channel-name yt-formatted-string,
+#channel-header #text.ytd-channel-name,
+ytd-c4-tabbed-header-renderer #channel-name yt-formatted-string {
+  font-family: "YouTube Sans", "Roboto", sans-serif !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.01em !important;
+}
+
+/* =========================================================
+   5. SECTION HEADERS, SHELF TITLES & PLAYLIST / SEARCH HEADERS
+   ========================================================= */
+ytd-rich-shelf-renderer #title,
+ytd-rich-shelf-renderer #title-text,
+ytd-shelf-renderer #title,
+ytd-shelf-renderer #title-text,
+yt-shelf-header-layout h2,
+yt-shelf-header-layout span,
+ytd-playlist-header-renderer h1,
+ytd-playlist-header-renderer yt-formatted-string#text,
+ytd-page-header-renderer h1,
+yt-live-chat-header-renderer #title,
+tp-yt-paper-dialog h2,
+ytd-engagement-panel-title-header-renderer #title-text {
+  font-family: "YouTube Sans", "Roboto", sans-serif !important;
+  font-weight: 700 !important;
+}
