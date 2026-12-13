@@ -19,13 +19,13 @@ After revert
 
 ## Firefox
 ### Method 1
-Download from the official Firefox addon store: Awaiting review by mozilla, Try method 2 until we get approved.
+Download from the official mozilla store: https://addons.mozilla.org/en-US/firefox/addon/youtube-font-revert/
 
 ### Method 2 (Temporary)
-1. Download the Firefox ```.zip```'s latest version.
+1. Download the Firefox ```.zip```'s latest version. (Or the ```.xpi```)
 2. Visit ```about:debugging```
 3. Click ```This Firefox```
-4. Click ```Load temporary add-on``` then select the .zip
+4. Click ```Load temporary add-on``` then select the .zip (Or the ```.xpi```)
 
 Note: This is **TEMPORARY** meaning it will be gone after you restart Firefox, To prevent this prefer using method 1.
 
