@@ -126,3 +126,10 @@ ytd-engagement-panel-title-header-renderer #title-text {
   font-family: "YouTube Sans", "Roboto", sans-serif !important;
   font-weight: 700 !important;
 }
+/* Comments Count Header (e.g. "857 Comments") */
+ytd-comments-header-renderer #count,
+ytd-comments-header-renderer #count yt-formatted-string.count-text,
+ytd-comments-header-renderer #count yt-formatted-string.count-text span {
+  font-family: "YouTube Sans", "Roboto", sans-serif !important;
+  font-weight: 700 !important;
+}
