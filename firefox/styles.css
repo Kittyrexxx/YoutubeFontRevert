@@ -133,3 +133,15 @@ ytd-comments-header-renderer #count yt-formatted-string.count-text span {
   font-family: "YouTube Sans", "Roboto", sans-serif !important;
   font-weight: 700 !important;
 }
+
+
+/* Item Section Headers (e.g. "Your YouTube channel", "General", "Email notifications") */
+ytd-item-section-header-renderer #title,
+ytd-item-section-header-renderer h2#title,
+ytd-page-introduction-renderer .ytdPageIntroductionRendererTitle,
+ytd-page-introduction-renderer .ytdPageIntroductionRendererTitle .ytAttributedStringHost,
+ytd-simple-menu-header-renderer h2,
+ytd-simple-menu-header-renderer h2 yt-formatted-string {
+  font-family: "YouTube Sans", "Roboto", sans-serif !important;
+  font-weight: 700 !important;
+}

@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "YouTube Sans Title Revert",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Reverts YouTube video titles, fullscreen overlays, Shorts, and channel headers back to YouTube Sans.",
   "icons": {
     "48": "icon.png",
@@ -20,7 +20,7 @@
   "browser_specific_settings": {
     "gecko": {
       "id": "yt-sans-revert@kittyrex.is-my.app",
-      "strict_min_version": "109.0",
+      "strict_min_version": "140.0",
       "data_collection_permissions": {
         "required": ["none"]
       }

@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "YouTube Font Revert",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Reverts YouTube video titles, fullscreen overlays, Shorts, and channel headers back to YouTube Sans.",
   "icons": {
     "48": "icon.png",
